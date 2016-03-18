@@ -7,7 +7,7 @@ I've used Word from the 1980s and offer some snippets which you may choose to co
 # Word Enhancements
 1. Code for Annotating Drafts
 2. Meta data
-3. [Build Blocks as Legal Clauses/Articles](https://github.com/simonduncan/Microsoft-Word-for-Legal-Services/blob/master/Add%20Quick%20Parts)
+3. [Build Blocks as Legal Clauses/Articles](https://github.com/simonduncan/Microsoft-Word-for-Legal-Services/wiki/Building-Blocks-for-Legal-Clauses)
 4. Building Blocks as Execution Blocks
 
 ## Related Projects
