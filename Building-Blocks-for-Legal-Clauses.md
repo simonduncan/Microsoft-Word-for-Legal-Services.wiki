@@ -9,7 +9,7 @@ Now users of the template may select the appropriate option from the content con
 * **alternative execution blocks**
 Noting that there are different execution blocks for a natural person, company, association, or statutory authority. Support non lawyers to undertake this discretion by annotating the text with appropriate comments. The comments are incorporated into the building block test. See the comments code for ways to inform the user.
 * **commonly negotiated clauses**
-An example my be an IP ownership and licence clause. Perhaps your options include (1) you own and they licence, (2) they own and you licence, (3) you jointly own and licence eachother to independently develop (4) you own and undertake to publish under an open licence. That is not an exhaustive list but does highlight examples of alternatives. Actual wording will depend on your IP policy, your jurisdiction and commercial aims.
+An example may be an _IP ownership and licence_ clause. Perhaps your options include (1) you own and they licence, (2) they own and you licence, (3) you jointly own and licence eachother to independently develop (4) you own and undertake to publish under an open licence. That is not an exhaustive list but does highlight examples of alternatives. Actual wording will depend on your IP policy, your jurisdiction and commercial aims.
 
 
 ## Reference
