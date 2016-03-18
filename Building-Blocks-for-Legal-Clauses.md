@@ -7,7 +7,7 @@ To quickly store your own blocks to Building Blocks Organizer then code has been
 # User Experience
 Now users of the template may select the appropriate option from content control. They may appreciate if you do this for:
 * alternative execution blocks
-Noting that there are different executions for a natural person, company, association, or statutory authority. Support non lawyers to undertake this discretion by annotating teh text with appropriate comments. See the comments code for ways to inform the user.
+Noting that there are different execution blocks for a natural person, company, association, or statutory authority. Support non lawyers to undertake this discretion by annotating the text with appropriate comments. The comments are incorporated into the building block test. See the comments code for ways to inform the user.
 
 ## Reference
 Gregory K. Maxey, http://gregmaxey.mvps.org/word_tip_pages/building_blocks_autotext.html
